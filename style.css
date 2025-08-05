@@ -1,0 +1,14 @@
+.next a{
+  text-decoration:none;
+  color:black;
+  background-color:gray;
+  border-radius:20px;
+  padding:10px;
+  display:flex;
+  justify-content:start;
+  font-size:25px;
+}
+
+body{
+  background-color:wheat;
+}
